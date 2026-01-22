@@ -1,1 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
 @import "tailwindcss";
+
+@layer utilities {
+  .inter-font {
+    font-family: "Inter", sans-serif;
+  }
+}
+
+.containers {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.continer-mobile {
+  width: 96%;
+  margin: 0 auto;
+}
+
+:root {
+  --bg-color: rgba(255, 255, 255, 1);
+}
