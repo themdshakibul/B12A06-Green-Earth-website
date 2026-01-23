@@ -2,22 +2,32 @@
 
 @import "tailwindcss";
 
+@layer base {
+  :root {
+    --color: 255 255 255;
+    --hero-backgroun: rgba(207, 240, 220, 1);
+    --card-backgroun: rgba(240, 253, 244, 1);
+    --background-primary: rgba(240, 253, 244, 1);
+  }
+}
+
 @layer utilities {
   .inter-font {
     font-family: "Inter", sans-serif;
   }
-}
 
-.containers {
-  width: 80%;
-  margin: 0 auto;
-}
+  .containers {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
 
-.continer-mobile {
-  width: 96%;
-  margin: 0 auto;
-}
-
-:root {
-  --bg-color: rgba(255, 255, 255, 1);
+  .b-hero {
+    background-image:
+      url(../assets/hero-leaf1.png), url(../assets/hero-leaf2.png);
+    background-repeat: no-repeat;
+    background-size: contain, contain;
+    background-position:
+      left bottom,
+      right bottom;
+  }
 }
