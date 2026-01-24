@@ -21,6 +21,11 @@
     margin: 0 auto;
   }
 
+  .containers1 {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
   .b-hero {
     background-image:
       url(../assets/hero-leaf1.png), url(../assets/hero-leaf2.png);
