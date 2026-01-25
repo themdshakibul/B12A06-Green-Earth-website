@@ -5,8 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="./src/output.css" rel="stylesheet" />
     <link href="./src/input.css" rel="stylesheet" />
-    <!-- favicon -->
 
+    <!-- icons CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <!-- favicon -->
     <link
       rel="icon"
       href="https://img.icons8.com/external-flat-icons-inmotus-design/67/external-green-leaf-flat-icons-inmotus-design-2.png"
@@ -31,17 +37,24 @@
               <li><a href="#">Plant a Tree</a></li>
             </ul>
           </div>
-          <!-- nav buttons -->
 
-          <button class="py-3 px-5 bg-amber-300 text-green-500 rounded-3xl">
+          <!-- nav buttons -->
+          <button
+            class="hidden md:block py-3 px-5 bg-amber-300 text-green-500 rounded-3xl"
+          >
             Plant a Tree
           </button>
+
+          <!-- hember menu -->
+          <div class="md:hidden text-3xl font-medium">
+            <i class="ri-menu-3-fill"></i>
+          </div>
         </div>
       </section>
     </nav>
 
     <!-- hero section  -->
-    <section class="mb-18 sm:mb-22 md:mb-28 bg-(--hero-backgroun) b-hero">
+    <section class="b-hero mb-18 sm:mb-22 md:mb-28 bg-(--hero-backgroun)">
       <!-- hero text  -->
       <div class="text-center h-auto py-22 md:py-28">
         <h1 class="text-5xl text-neutral-800 font-bold leading-16">
@@ -70,16 +83,56 @@
               <button class="bg-green-500 w-full text-left py-1 px-3">
                 All Trees
               </button>
-              <button>Fruit Trees</button>
-              <button>Flowering Trees</button>
-              <button>Shade Trees</button>
-              <button>Medicinal Trees</button>
-              <button>Timber Trees</button>
-              <button>Evergreen Trees</button>
-              <button>Ornamental Plants</button>
-              <button>Bamboo</button>
-              <button>Climbers</button>
-              <button>Aquatic Plants</button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Fruit Trees
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Flowering Trees
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Shade Trees
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Medicinal Trees
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Timber Trees
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Evergreen Trees
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Ornamental Plants
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Bamboo
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Climbers
+              </button>
+              <button
+                class="hover:bg-green-500 w-full py-1 px-3 text-left hover:text-white"
+              >
+                Aquatic Plants
+              </button>
             </div>
           </div>
         </div>
@@ -339,18 +392,16 @@
 
     <section>
       <div class="bg-green-800">
-        <div class="containers mx-auto py-20 flex items-center justify-center">
-          <div class="text-center">
-            <!-- text -->
-            <div class="mb-18">
-              <h2 class="text-4xl text-white font-medium">
-                Plant a Tree Today
-              </h2>
-            </div>
+        <div class="containers mx-auto py-14 sm:py-16 md:py-20">
+          <!-- text -->
+          <div class="mb-12 text-center">
+            <h2 class="text-4xl text-white font-medium">Plant a Tree Today</h2>
+          </div>
 
-            <!-- input  form  -->
+          <!-- input  form  -->
+          <div class="px-2">
             <form
-              class="bg-green-600 max-w-auto sm:w-130 md:w-162 mx-auto rounded-md p-5 sm:p-10"
+              class="bg-green-600 max-w-auto sm:w-130 md:w-162 mx-auto rounded-md px-5 p-5 sm:p-10"
             >
               <div class="flex flex-col gap-5">
                 <input
@@ -366,10 +417,18 @@
                 />
 
                 <select class="bg-white p-3 rounded-md" name="text" id="text">
-                  <option value="text">The number ot the 1</option>
-                  <option value="text">The number ot the 1</option>
-                  <option value="text">The number ot the 1</option>
-                  <option value="text">The number ot the 1</option>
+                  <option class="rounded-md bg-amber-50" value="text">
+                    The number 1
+                  </option>
+                  <option class="rounded-md bg-amber-50" value="text">
+                    The number 2
+                  </option>
+                  <option class="rounded-md bg-amber-50" value="text">
+                    The number 3
+                  </option>
+                  <option class="rounded-md bg-amber-50" value="text">
+                    The number 4
+                  </option>
                 </select>
                 <input
                   class="py-3 px-5 bg-amber-300 text-green-500 rounded-3xl"

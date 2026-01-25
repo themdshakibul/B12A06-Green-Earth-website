@@ -8,21 +8,17 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-amber-50: oklch(98.7% 0.022 95.277);
     --color-amber-300: oklch(87.9% 0.169 91.605);
-    --color-amber-400: oklch(82.8% 0.189 84.429);
     --color-green-200: oklch(92.5% 0.084 155.995);
     --color-green-500: oklch(72.3% 0.219 149.579);
     --color-green-600: oklch(62.7% 0.194 149.214);
-    --color-green-700: oklch(52.7% 0.154 150.069);
     --color-green-800: oklch(44.8% 0.119 151.328);
     --color-green-900: oklch(39.3% 0.095 152.535);
     --color-green-950: oklch(26.6% 0.065 152.934);
     --color-neutral-800: oklch(26.9% 0 0);
     --color-white: #fff;
     --spacing: 0.25rem;
-    --container-md: 28rem;
-    --container-lg: 32rem;
     --text-xl: 1.25rem;
     --text-xl--line-height: calc(1.75 / 1.25);
     --text-2xl: 1.5rem;
@@ -200,11 +196,11 @@
   .mx-auto {
     margin-inline: auto;
   }
-  .mb-1 {
-    margin-bottom: calc(var(--spacing) * 1);
-  }
   .mb-10 {
     margin-bottom: calc(var(--spacing) * 10);
+  }
+  .mb-12 {
+    margin-bottom: calc(var(--spacing) * 12);
   }
   .mb-16 {
     margin-bottom: calc(var(--spacing) * 16);
@@ -230,53 +226,17 @@
   .h-80 {
     height: calc(var(--spacing) * 80);
   }
-  .h-147 {
-    height: calc(var(--spacing) * 147);
-  }
   .h-auto {
     height: auto;
   }
-  .max-h-147 {
-    max-height: calc(var(--spacing) * 147);
-  }
   .w-83 {
     width: calc(var(--spacing) * 83);
-  }
-  .w-99 {
-    width: calc(var(--spacing) * 99);
-  }
-  .w-162 {
-    width: calc(var(--spacing) * 162);
-  }
-  .w-500 {
-    width: calc(var(--spacing) * 500);
-  }
-  .w-\[50px\] {
-    width: 50px;
-  }
-  .w-\[99\%\] {
-    width: 99%;
-  }
-  .w-\[500px\] {
-    width: 500px;
-  }
-  .w-\[650px\] {
-    width: 650px;
-  }
-  .w-fit {
-    width: fit-content;
   }
   .w-full {
     width: 100%;
   }
   .max-w-132 {
     max-width: calc(var(--spacing) * 132);
-  }
-  .max-w-162 {
-    max-width: calc(var(--spacing) * 162);
-  }
-  .max-w-md {
-    max-width: var(--container-md);
   }
   .border-collapse {
     border-collapse: collapse;
@@ -351,14 +311,11 @@
   .bg-\(--hero-backgroun\) {
     background-color: var(--hero-backgroun);
   }
-  .bg-amber-200 {
-    background-color: var(--color-amber-200);
+  .bg-amber-50 {
+    background-color: var(--color-amber-50);
   }
   .bg-amber-300 {
     background-color: var(--color-amber-300);
-  }
-  .bg-amber-400 {
-    background-color: var(--color-amber-400);
   }
   .bg-green-200 {
     background-color: var(--color-green-200);
@@ -369,17 +326,11 @@
   .bg-green-600 {
     background-color: var(--color-green-600);
   }
-  .bg-green-700 {
-    background-color: var(--color-green-700);
-  }
   .bg-green-800 {
     background-color: var(--color-green-800);
   }
   .bg-green-900 {
     background-color: var(--color-green-900);
-  }
-  .bg-green-950 {
-    background-color: var(--color-green-950);
   }
   .bg-white {
     background-color: var(--color-white);
@@ -395,9 +346,6 @@
   }
   .p-5 {
     padding: calc(var(--spacing) * 5);
-  }
-  .p-10 {
-    padding: calc(var(--spacing) * 10);
   }
   .px-2 {
     padding-inline: calc(var(--spacing) * 2);
@@ -417,17 +365,14 @@
   .py-3 {
     padding-block: calc(var(--spacing) * 3);
   }
-  .py-4 {
-    padding-block: calc(var(--spacing) * 4);
-  }
   .py-5 {
     padding-block: calc(var(--spacing) * 5);
   }
+  .py-14 {
+    padding-block: calc(var(--spacing) * 14);
+  }
   .py-18 {
     padding-block: calc(var(--spacing) * 18);
-  }
-  .py-20 {
-    padding-block: calc(var(--spacing) * 20);
   }
   .py-22 {
     padding-block: calc(var(--spacing) * 22);
@@ -501,6 +446,20 @@
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
   }
+  .hover\:bg-green-500 {
+    &:hover {
+      @media (hover: hover) {
+        background-color: var(--color-green-500);
+      }
+    }
+  }
+  .hover\:text-white {
+    &:hover {
+      @media (hover: hover) {
+        color: var(--color-white);
+      }
+    }
+  }
   .sm\:mb-16 {
     @media (width >= 40rem) {
       margin-bottom: calc(var(--spacing) * 16);
@@ -516,24 +475,9 @@
       height: calc(var(--spacing) * 35);
     }
   }
-  .sm\:w-16 {
-    @media (width >= 40rem) {
-      width: calc(var(--spacing) * 16);
-    }
-  }
-  .sm\:w-120 {
-    @media (width >= 40rem) {
-      width: calc(var(--spacing) * 120);
-    }
-  }
   .sm\:w-130 {
     @media (width >= 40rem) {
       width: calc(var(--spacing) * 130);
-    }
-  }
-  .sm\:max-w-md {
-    @media (width >= 40rem) {
-      max-width: var(--container-md);
     }
   }
   .sm\:basis-\[20\%\] {
@@ -559,6 +503,11 @@
   .sm\:p-10 {
     @media (width >= 40rem) {
       padding: calc(var(--spacing) * 10);
+    }
+  }
+  .sm\:py-16 {
+    @media (width >= 40rem) {
+      padding-block: calc(var(--spacing) * 16);
     }
   }
   .sm\:py-25 {
@@ -593,19 +542,24 @@
       display: block;
     }
   }
+  .md\:hidden {
+    @media (width >= 48rem) {
+      display: none;
+    }
+  }
   .md\:w-162 {
     @media (width >= 48rem) {
       width: calc(var(--spacing) * 162);
     }
   }
-  .md\:max-w-lg {
-    @media (width >= 48rem) {
-      max-width: var(--container-lg);
-    }
-  }
   .md\:grid-cols-2 {
     @media (width >= 48rem) {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .md\:py-20 {
+    @media (width >= 48rem) {
+      padding-block: calc(var(--spacing) * 20);
     }
   }
   .md\:py-28 {
@@ -655,8 +609,11 @@
     background-size: contain, contain;
     background-position: left bottom, right bottom;
   }
-  .hidden {
-    display: none;
+  .b-hero-mobile {
+    background-image: url(../assets/hero-leaf1.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center bottom;
   }
 }
 @property --tw-border-style {

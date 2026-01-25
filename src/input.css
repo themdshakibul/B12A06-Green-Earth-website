@@ -35,7 +35,10 @@
       left bottom,
       right bottom;
   }
-  .hidden {
-    display: none;
+  .b-hero-mobile {
+    background-image: url(../assets/hero-leaf1.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center bottom;
   }
 }
