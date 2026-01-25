@@ -217,9 +217,6 @@
   .hidden {
     display: none;
   }
-  .table {
-    display: table;
-  }
   .h-30 {
     height: calc(var(--spacing) * 30);
   }
@@ -237,12 +234,6 @@
   }
   .max-w-132 {
     max-width: calc(var(--spacing) * 132);
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
   }
   .grid-cols-1 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
@@ -297,10 +288,6 @@
   }
   .rounded-md {
     border-radius: var(--radius-md);
-  }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
   }
   .bg-\(--background-primary\) {
     background-color: var(--background-primary);
@@ -438,13 +425,6 @@
   }
   .text-white {
     color: var(--color-white);
-  }
-  .underline {
-    text-decoration-line: underline;
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   .hover\:bg-green-500 {
     &:hover {
@@ -603,23 +583,21 @@
     max-width: 1400px;
     margin: 0 auto;
   }
-  .b-hero {
-    background-image: url(../assets/hero-leaf1.png), url(../assets/hero-leaf2.png);
-    background-repeat: no-repeat;
-    background-size: contain, contain;
-    background-position: left bottom, right bottom;
-  }
   .b-hero-mobile {
     background-image: url(../assets/hero-leaf1.png);
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center bottom;
   }
-}
-@property --tw-border-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
+  @media (min-width: 770px) {
+    #b-hero {
+      background: url("../assets/hero-leaf1.png"), url("../assets/hero-leaf2.png");
+      background-position: left center, right center;
+      background-size: left contain, left contain;
+      background-repeat: no-repeat, no-repeat;
+      background-color: var(--hero-backgroun);
+    }
+  }
 }
 @property --tw-leading {
   syntax: "*";
@@ -629,18 +607,11 @@
   syntax: "*";
   inherits: false;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
-      --tw-border-style: solid;
       --tw-leading: initial;
       --tw-font-weight: initial;
-      --tw-outline-style: solid;
     }
   }
 }
