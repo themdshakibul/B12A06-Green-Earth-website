@@ -10,7 +10,7 @@
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** https://themdshakibul.github.io/B12A06-Green-Earth-website/
+🔗 **Live Website:** https://themdshakibul.github.io/Green-Earth-website/
 
 ---
 
